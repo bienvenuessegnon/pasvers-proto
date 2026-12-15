@@ -1,0 +1,468 @@
+{
+  "_note": "Données d'exemple — prototype Pasvers. Les dates sont relatives (calculées à partir d'aujourd'hui) ; les montants et liens officiels sont des espaces réservés.",
+  "opportunites": [
+    {
+      "id": "erasmus-mundus",
+      "type": "Bourse",
+      "titre": "Bourse Erasmus Mundus",
+      "organisation": "Consortium universitaire européen",
+      "lieu": "Europe · plusieurs pays",
+      "format": "Présentiel",
+      "niveau": "Master",
+      "financement": "[Montant officiel à vérifier]",
+      "deadlineJ": 12,
+      "verifJ": -2,
+      "lien": "[lien officiel]",
+      "resume": "Master conjoint dans deux ou trois universités européennes. Programme sélectif, très demandé par les étudiants africains.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "L3",
+            "Licence",
+            "Master"
+          ],
+          "libelle": "Licence obtenue ou en dernière année"
+        },
+        {
+          "cle": "langues",
+          "valeurs": [
+            "Anglais"
+          ],
+          "libelle": "Anglais (niveau B2 recommandé)"
+        },
+        {
+          "cle": "filiere",
+          "valeurs": [
+            "Informatique",
+            "Mathématiques",
+            "Data / IA",
+            "Ingénierie"
+          ],
+          "libelle": "Filière scientifique"
+        }
+      ],
+      "documents": [
+        "CV au format Europass",
+        "Lettre de motivation",
+        "Relevés de notes traduits",
+        "Deux lettres de recommandation",
+        "Certificat d'anglais"
+      ],
+      "suivis": 128,
+      "groupes": 3,
+      "tags": [
+        "Master",
+        "International"
+      ]
+    },
+    {
+      "id": "stage-data-cotonou",
+      "type": "Stage",
+      "titre": "Stage Data & IA",
+      "organisation": "Startup tech à Cotonou (exemple)",
+      "lieu": "Cotonou",
+      "format": "Hybride",
+      "niveau": "L3 · Master",
+      "financement": "Gratification [à préciser]",
+      "deadlineJ": 5,
+      "verifJ": -1,
+      "lien": "[lien officiel]",
+      "resume": "Six mois au sein d'une équipe produit : nettoyage de données, tableaux de bord et premiers modèles de machine learning.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "L3",
+            "Master"
+          ],
+          "libelle": "L3 ou Master"
+        },
+        {
+          "cle": "filiere",
+          "valeurs": [
+            "Informatique",
+            "Mathématiques",
+            "Data / IA"
+          ],
+          "libelle": "Informatique, maths ou data"
+        },
+        {
+          "cle": "langues",
+          "valeurs": [
+            "Français"
+          ],
+          "libelle": "Français courant"
+        }
+      ],
+      "documents": [
+        "CV",
+        "Lien GitHub ou portfolio",
+        "Courte lettre de motivation"
+      ],
+      "suivis": 64,
+      "groupes": 1,
+      "tags": [
+        "Data",
+        "Bénin"
+      ]
+    },
+    {
+      "id": "hackathon-sante",
+      "type": "Hackathon",
+      "titre": "Hackathon Santé numérique",
+      "organisation": "Collectif tech béninois (exemple)",
+      "lieu": "Abomey-Calavi",
+      "format": "Présentiel · 48 h",
+      "niveau": "Tous niveaux",
+      "financement": "Prix [à préciser]",
+      "deadlineJ": 3,
+      "verifJ": -3,
+      "lien": "[lien officiel]",
+      "resume": "48 heures pour prototyper une solution d'accès aux soins, en équipe de 3 à 5 personnes.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "L1",
+            "L2",
+            "L3",
+            "Master"
+          ],
+          "libelle": "Étudiant inscrit"
+        },
+        {
+          "cle": "interets",
+          "valeurs": [
+            "Santé",
+            "Développement web",
+            "Data / IA"
+          ],
+          "libelle": "Intérêt santé ou tech"
+        }
+      ],
+      "documents": [
+        "Formulaire d'inscription",
+        "Composition de l'équipe"
+      ],
+      "suivis": 41,
+      "groupes": 4,
+      "tags": [
+        "Équipe",
+        "Santé"
+      ]
+    },
+    {
+      "id": "ecole-ete-ia",
+      "type": "École d'été",
+      "titre": "École d'été IA & Data",
+      "organisation": "Université partenaire (exemple)",
+      "lieu": "En ligne",
+      "format": "2 semaines",
+      "niveau": "L3 · Master",
+      "financement": "Gratuite · [conditions]",
+      "deadlineJ": 21,
+      "verifJ": -4,
+      "lien": "[lien officiel]",
+      "resume": "Cours intensifs, projets en petits groupes et rencontres avec des chercheurs africains en IA.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "L3",
+            "Master"
+          ],
+          "libelle": "L3 ou Master"
+        },
+        {
+          "cle": "langues",
+          "valeurs": [
+            "Anglais"
+          ],
+          "libelle": "Anglais"
+        },
+        {
+          "cle": "filiere",
+          "valeurs": [
+            "Informatique",
+            "Mathématiques",
+            "Data / IA"
+          ],
+          "libelle": "Filière scientifique"
+        }
+      ],
+      "documents": [
+        "CV",
+        "Lettre de motivation",
+        "Relevé de notes"
+      ],
+      "suivis": 87,
+      "groupes": 2,
+      "tags": [
+        "IA",
+        "En ligne"
+      ]
+    },
+    {
+      "id": "bourse-master-ia",
+      "type": "Bourse",
+      "titre": "Bourse de Master en IA",
+      "organisation": "Fondation (exemple)",
+      "lieu": "Afrique de l'Ouest",
+      "format": "Présentiel",
+      "niveau": "Master",
+      "financement": "[Montant officiel à vérifier]",
+      "deadlineJ": 34,
+      "verifJ": -5,
+      "lien": "[lien officiel]",
+      "resume": "Bourse complète pour un Master en intelligence artificielle dans une université africaine partenaire.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "Master"
+          ],
+          "libelle": "Licence obtenue"
+        },
+        {
+          "cle": "filiere",
+          "valeurs": [
+            "Informatique",
+            "Mathématiques",
+            "Data / IA"
+          ],
+          "libelle": "Filière scientifique"
+        },
+        {
+          "cle": "langues",
+          "valeurs": [
+            "Anglais"
+          ],
+          "libelle": "Anglais"
+        }
+      ],
+      "documents": [
+        "CV",
+        "Lettre de motivation",
+        "Diplôme de Licence",
+        "Deux recommandations"
+      ],
+      "suivis": 52,
+      "groupes": 1,
+      "tags": [
+        "Master",
+        "IA"
+      ]
+    },
+    {
+      "id": "stage-web-ong",
+      "type": "Stage",
+      "titre": "Stage développeur web",
+      "organisation": "ONG éducation (exemple)",
+      "lieu": "Porto-Novo",
+      "format": "Présentiel",
+      "niveau": "L2 · L3",
+      "financement": "[à préciser]",
+      "deadlineJ": -2,
+      "verifJ": -9,
+      "lien": "[lien officiel]",
+      "resume": "Contribuer au site et aux outils internes d'une ONG éducative.",
+      "criteres": [
+        {
+          "cle": "niveau",
+          "valeurs": [
+            "L2",
+            "L3"
+          ],
+          "libelle": "L2 ou L3"
+        }
+      ],
+      "documents": [
+        "CV"
+      ],
+      "suivis": 23,
+      "groupes": 0,
+      "tags": [
+        "Web"
+      ]
+    }
+  ],
+  "temoignages": {
+    "erasmus-mundus": [
+      {
+        "nom": "Aïcha K.",
+        "role": "Lauréate (exemple)",
+        "texte": "Commence la lettre tôt et fais-la relire par deux personnes. Le groupe Pasvers m'a beaucoup aidée."
+      },
+      {
+        "nom": "Romaric D.",
+        "role": "Lauréat (exemple)",
+        "texte": "Les lettres de recommandation prennent du temps : demande-les dès l'ouverture."
+      }
+    ],
+    "default": [
+      {
+        "nom": "Ancien participant",
+        "role": "Témoignage (exemple)",
+        "texte": "Lis bien les critères, puis prépare tes documents un par un. Un pas à la fois."
+      }
+    ]
+  },
+  "parcours": [
+    {
+      "id": "lettre",
+      "titre": "Réussir sa lettre de motivation",
+      "lecons": 5,
+      "duree": "25 min",
+      "progres": 2,
+      "couleur": "emerald",
+      "lecon": {
+        "titre": "La structure en 3 paragraphes",
+        "contenu": [
+          "Une bonne lettre tient sur une page et suit trois temps : toi, eux, nous.",
+          "1. Toi : ton parcours et ce qui te motive, avec un exemple concret.",
+          "2. Eux : pourquoi ce programme précisément. Cite un cours, un projet ou une valeur.",
+          "3. Nous : ce que tu vas apporter et ce que tu feras ensuite."
+        ],
+        "quiz": [
+          {
+            "q": "Quelle longueur viser pour une lettre de motivation ?",
+            "options": [
+              "Une page",
+              "Trois pages",
+              "Une ligne"
+            ],
+            "bonne": 0
+          },
+          {
+            "q": "Que mettre dans le paragraphe « Eux » ?",
+            "options": [
+              "Ton âge",
+              "Pourquoi ce programme précisément",
+              "Tes loisirs"
+            ],
+            "bonne": 1
+          },
+          {
+            "q": "Un bon exemple concret, c'est :",
+            "options": [
+              "« Je suis motivé »",
+              "« J'ai déployé une API de scoring utilisée par 50 testeurs »",
+              "« J'aime l'informatique »"
+            ],
+            "bonne": 1
+          }
+        ]
+      }
+    },
+    {
+      "id": "cv",
+      "titre": "Un CV qui passe les logiciels de tri",
+      "lecons": 4,
+      "duree": "20 min",
+      "progres": 0,
+      "couleur": "sun"
+    },
+    {
+      "id": "entretien",
+      "titre": "Préparer un entretien de sélection",
+      "lecons": 6,
+      "duree": "35 min",
+      "progres": 0,
+      "couleur": "charcoal"
+    },
+    {
+      "id": "appel",
+      "titre": "Lire un appel à candidatures",
+      "lecons": 3,
+      "duree": "12 min",
+      "progres": 3,
+      "couleur": "emerald"
+    }
+  ],
+  "groupes": [
+    {
+      "id": "g1",
+      "opp": "erasmus-mundus",
+      "nom": "Groupe Erasmus Mundus",
+      "membres": 5,
+      "places": 6,
+      "activite": "Relecture des lettres ce soir"
+    },
+    {
+      "id": "g2",
+      "opp": "hackathon-sante",
+      "nom": "Équipe Santé numérique",
+      "membres": 3,
+      "places": 5,
+      "activite": "Cherche un profil design"
+    },
+    {
+      "id": "g3",
+      "opp": "ecole-ete-ia",
+      "nom": "École d'été IA — entraide",
+      "membres": 8,
+      "places": 10,
+      "activite": "Partage de CV"
+    }
+  ],
+  "mentors": [
+    {
+      "nom": "Aïcha K.",
+      "titre": "Lauréate bourse de Master (exemple)",
+      "domaines": [
+        "Lettre",
+        "Entretien"
+      ],
+      "dispo": "Disponible"
+    },
+    {
+      "nom": "Romaric D.",
+      "titre": "Ancien stagiaire data (exemple)",
+      "domaines": [
+        "CV",
+        "Data"
+      ],
+      "dispo": "Cette semaine"
+    },
+    {
+      "nom": "Mariam S.",
+      "titre": "Gagnante de hackathon (exemple)",
+      "domaines": [
+        "Pitch",
+        "Équipe"
+      ],
+      "dispo": "Disponible"
+    }
+  ],
+  "file_admin": [
+    {
+      "titre": "Bourse doctorale (source à confirmer)",
+      "source": "Page relayée sur un réseau social",
+      "raison": "Source non officielle",
+      "score": 0.54,
+      "detecte": -1
+    },
+    {
+      "titre": "Stage marketing digital",
+      "source": "Site d'entreprise",
+      "raison": "Date limite introuvable",
+      "score": 0.61,
+      "detecte": 0
+    },
+    {
+      "titre": "Bourse Erasmus Mundus (doublon ?)",
+      "source": "Agrégateur",
+      "raison": "Doublon probable",
+      "score": 0.72,
+      "detecte": 0
+    },
+    {
+      "titre": "Concours de startups étudiantes",
+      "source": "Site officiel",
+      "raison": "Éligibilité ambiguë",
+      "score": 0.66,
+      "detecte": -2
+    }
+  ]
+}
