@@ -1,0 +1,291 @@
+{
+ "date": "2026-12-15",
+ "liens": [
+  {
+   "url": "https://admission.kaist.ac.kr/intl-graduate/",
+   "status": 200,
+   "final_url": "https://admission.kaist.ac.kr/intl-graduate/",
+   "method": "GET"
+  },
+  {
+   "url": "https://admissions.kaust.edu.sa/fees-funding",
+   "status": 200,
+   "final_url": "https://admissions.kaust.edu.sa/fees-funding",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
+   "status": 200,
+   "final_url": "https://africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://ai-master.lisn.upsaclay.fr/admissions/scholarships/",
+   "status": 200,
+   "final_url": "https://ai-master.lisn.upsaclay.fr/admissions/scholarships/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://aims-senegal.org/faqs/",
+   "status": 200,
+   "final_url": "https://aims-senegal.org/faqs/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://aissprogram.eu/application-procedure/",
+   "status": 200,
+   "final_url": "https://aissprogram.eu/application-procedure/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://aissprogram.eu/how-to-apply/",
+   "status": 200,
+   "final_url": "https://aissprogram.eu/how-to-apply/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://apply.gatsby.ucl.ac.uk/register",
+   "status": 200,
+   "final_url": "https://apply.gatsby.ucl.ac.uk/register",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://apply.kaust.edu.sa/apply/",
+   "status": 200,
+   "final_url": "https://apply.kaust.edu.sa/apply/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://deai.ulb.ac.be/emundus/",
+   "status": null,
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+   "method": "GET"
+  },
+  {
+   "url": "https://deai.ulb.be/home/students/admission/",
+   "status": null,
+   "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+   "method": "GET"
+  },
+  {
+   "url": "https://deeplearningindaba.com/2027/",
+   "status": 200,
+   "final_url": "https://deeplearningindaba.com/2027/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://emundus-ipcv.u-bordeaux.fr/en/",
+   "status": 200,
+   "final_url": "https://emundus-ipcv.u-bordeaux.fr/en/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+   "status": 200,
+   "final_url": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://master-cyberus.eu/",
+   "status": 200,
+   "final_url": "https://master-cyberus.eu/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://master-cyberus.eu/faq",
+   "status": 200,
+   "final_url": "https://master-cyberus.eu/faq",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+   "status": 200,
+   "final_url": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://mastergeotech.info/how-to-apply/dates-and-deadlines/",
+   "status": 200,
+   "final_url": "https://mastergeotech.info/how-to-apply/dates-and-deadlines/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://masterschool.28digital.eu/admissions",
+   "status": 200,
+   "final_url": "https://masterschool.28digital.eu/admissions",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "status": 403,
+   "final_url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "method": "GET"
+  },
+  {
+   "url": "https://trendinafrica.org/trend-camina/",
+   "status": 200,
+   "final_url": "https://trendinafrica.org/trend-camina/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+   "status": 200,
+   "final_url": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+   "status": 200,
+   "final_url": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "status": 200,
+   "final_url": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+   "status": 200,
+   "final_url": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.intermaths.eu/erasmus-mundus/apply",
+   "status": 200,
+   "final_url": "https://www.intermaths.eu/erasmus-mundus/apply",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.m2lschool.org/",
+   "status": 200,
+   "final_url": "https://www.m2lschool.org/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.master-ediss.eu/admission/",
+   "status": 200,
+   "final_url": "https://www.master-ediss.eu/admission/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "status": 200,
+   "final_url": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.oxfordml.school/",
+   "status": 200,
+   "final_url": "https://www.oxfordml.school/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.oxfordml.school/faq",
+   "status": 200,
+   "final_url": "https://www.oxfordml.school/faq",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.studyinfo.fi",
+   "status": 200,
+   "final_url": "https://opintopolku.fi/konfo/en/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.tefconnect.com",
+   "status": 200,
+   "final_url": "https://tefconnect.com/",
+   "method": "GET"
+  },
+  {
+   "url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+   "status": 200,
+   "final_url": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.turkiyeburslari.gov.tr/calendar",
+   "status": 200,
+   "final_url": "https://www.turkiyeburslari.gov.tr/calendar",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies",
+   "status": 200,
+   "final_url": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.unite-codas-master.eu/admission.html",
+   "status": 200,
+   "final_url": "https://www.unite-codas-master.eu/admission.html",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "status": 200,
+   "final_url": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+   "status": 200,
+   "final_url": "https://www.worldbank.org/ext/en/careers/talent-programs/wbg-pioneers",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+   "status": 200,
+   "final_url": "https://zindi.world/competitions/ai-agents-for-ran-challenge",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+   "status": 200,
+   "final_url": "https://zindi.world/competitions/farmedge-tinyml-challenge",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "status": 200,
+   "final_url": "https://zindi.world/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "status": 200,
+   "final_url": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "method": "HEAD"
+  },
+  {
+   "url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+   "status": 200,
+   "final_url": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+   "method": "HEAD"
+  }
+ ],
+ "alertes": [
+  {
+   "id": "emjm-deai-2027",
+   "probleme": "lien officiel en erreur → file « à valider »",
+   "detail": {
+    "url": "https://deai.ulb.be/home/students/admission/",
+    "status": null,
+    "error": "URLError: <urlopen error [SSL: UNEXPECTED_EOF_WHILE_READING] EOF occurred in violation of protocol (_ssl.c:1029)>",
+    "method": "GET"
+   }
+  },
+  {
+   "id": "mbzuai-msc-2027",
+   "probleme": "lien officiel en erreur → file « à valider »",
+   "detail": {
+    "url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+    "status": 403,
+    "final_url": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+    "method": "GET"
+   }
+  }
+ ]
+}

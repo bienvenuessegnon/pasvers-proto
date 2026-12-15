@@ -1,0 +1,65 @@
+{
+  "id": "./",
+  "name": "Pasvers : ton prochain pas commence ici",
+  "short_name": "Pasvers",
+  "lang": "fr",
+  "dir": "ltr",
+  "start_url": "./#/accueil",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#FAF7F0",
+  "theme_color": "#0B6E4F",
+  "categories": [
+    "education"
+  ],
+  "description": "Bourses, Masters financés, stages, hackathons et écoles d'été vérifiés pour les étudiants béninois.",
+  "icons": [
+    {
+      "src": "../icons/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "../icons/icon-maskable-192.png",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "maskable"
+    },
+    {
+      "src": "../icons/icon-maskable-512.png",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "maskable"
+    }
+  ],
+  "shortcuts": [
+    {
+      "name": "Mes candidatures",
+      "url": "./#/candidatures",
+      "icons": [
+        {
+          "src": "../icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    },
+    {
+      "name": "Dates limites",
+      "url": "./#/candidatures?vue=cal",
+      "icons": [
+        {
+          "src": "../icons/icon-192.png",
+          "sizes": "192x192"
+        }
+      ]
+    }
+  ]
+}

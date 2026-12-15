@@ -3,21 +3,154 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-<title>Pasvers · Ton prochain pas commence ici</title>
-<meta name="description" content="Pasvers : bourses, stages, hackathons et écoles d'été vérifiés pour les étudiants béninois. Prototype avec données d'exemple.">
+<title>Pasvers : bourses, stages et hackathons vérifiés pour les étudiants béninois</title>
+<meta name="description" content="Pasvers rassemble les bourses, Masters financés, stages, hackathons et écoles d'été accessibles aux étudiants béninois, vérifiés sur les sites officiels. Éligibilité, suivi des dossiers et rappels de dates limites.">
 <meta name="theme-color" content="#0B6E4F">
-<link rel="manifest" href="manifest.webmanifest">
+<link rel="canonical" href="https://bienvenuessegnon.github.io/pasvers-proto/">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="fr_FR">
+<meta property="og:site_name" content="Pasvers">
+<meta property="og:title" content="Pasvers : ton prochain pas commence ici">
+<meta property="og:description" content="Bourses, stages, hackathons et écoles d'été vérifiés pour les étudiants béninois. Éligibilité, suivi et rappels.">
+<meta property="og:url" content="https://bienvenuessegnon.github.io/pasvers-proto/">
+<meta property="og:image" content="https://bienvenuessegnon.github.io/pasvers-proto/img/og-pasvers.png">
+<meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="Pasvers : ton prochain pas commence ici">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Pasvers : ton prochain pas commence ici">
+<meta name="twitter:description" content="Opportunités vérifiées pour les étudiants béninois.">
+<meta name="twitter:image" content="https://bienvenuessegnon.github.io/pasvers-proto/img/og-pasvers.png">
+<link rel="manifest" href="app/manifest.webmanifest">
 <link rel="icon" href="favicon.svg" type="image/svg+xml">
 <link rel="icon" href="favicon.ico" sizes="any">
 <link rel="apple-touch-icon" href="icons/apple-touch-icon-180.png">
-<meta name="apple-mobile-web-app-capable" content="yes">
-<meta name="apple-mobile-web-app-title" content="Pasvers">
 <link rel="preload" href="fonts/Poppins-SemiBold.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/Inter-Regular.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="styles.css">
+<link rel="stylesheet" href="landing.css">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"Pasvers","applicationCategory":"EducationalApplication","operatingSystem":"Web","inLanguage":"fr","description":"Opportunités vérifiées (bourses, stages, hackathons, écoles d'été) pour les étudiants béninois.","url":"https://bienvenuessegnon.github.io/pasvers-proto/","offers":{"@type":"Offer","price":"0","priceCurrency":"XOF"},"creator":{"@type":"Person","name":"Bienvenu ESSEGNON"}}</script>
 </head>
 <body>
-<div class="shell"><main id="app" aria-live="polite"></main><nav class="nav" id="nav"></nav></div>
-<script src="app.js"></script>
+<a class="skip" href="#main">Aller au contenu</a>
+<header class="hdr" id="top">
+  <div class="wrap hdr-in">
+    <a href="./" class="brand" aria-label="Pasvers, accueil"><img src="img/pasvers-horizontal-color.svg" alt="Pasvers" width="150" height="32"></a>
+    <nav class="hnav" aria-label="Sections">
+      <a href="#fonctionnalites">Fonctionnalités</a><a href="#comment">Comment ça marche</a><a href="#opportunites">Opportunités</a><a href="#faq">FAQ</a>
+    </nav>
+    <a class="btn btn-sm" href="app/">Ouvrir l'appli</a>
+  </div>
+</header>
+
+<main id="main">
+<section class="hero">
+  <div class="wrap hero-in">
+    <div class="hero-txt">
+      <p class="eyebrow">Bourses · Masters financés · Stages · Hackathons · Écoles d'été</p>
+      <h1>Ton prochain pas <span class="hl">commence ici.</span></h1>
+      <p class="lead">Pasvers rassemble les opportunités accessibles aux étudiants béninois, <strong>vérifiées sur les sites officiels</strong>. Tu vois en un coup d'œil si tu es éligible, tu suis tes dossiers et tu ne rates plus une date limite.</p>
+      <div class="ctas">
+        <a class="btn btn-lg" href="app/">Ouvrir l'appli <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg></a>
+        <button class="btn btn-lg btn-ghost" id="install" type="button">Installer sur mon téléphone</button>
+      </div>
+      <ul class="stats" aria-live="polite">
+        <li><b data-stat="total">30+</b><span>fiches vérifiées</span></li>
+        <li><b data-stat="open">–</b><span>ouvertes ou annoncées</span></li>
+        <li><b data-stat="verif">15 déc. 2026</b><span>dernière vérification</span></li>
+      </ul>
+      <p class="tiny">Gratuit · sans compte · ton profil reste sur ton téléphone.</p>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="blob"></div>
+      <div class="phone p2"><img src="img/screen-fiche.png" alt="" width="390" height="844"></div>
+      <div class="phone p1"><img src="img/screen-accueil.png" alt="" width="390" height="844"></div>
+      <div class="float f1"><span class="dot"></span>Tu es éligible</div>
+      <div class="float f2"><svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg><span data-stat="next">Prochaine date limite</span></div>
+    </div>
+  </div>
+</section>
+
+<section class="sources" aria-label="Exemples de programmes suivis">
+  <div class="wrap">
+    <p class="muted center small">Exemples de programmes suivis sur leurs sites officiels <span class="nb">(Pasvers n'est affilié à aucun d'eux)</span></p>
+    <ul class="logos"><li>Erasmus Mundus</li><li>KAUST</li><li>Zindi</li><li>UIT</li><li>Campus France</li><li>Banque mondiale</li><li>AIMS</li><li>Deep Learning Indaba</li></ul>
+  </div>
+</section>
+
+<section class="sec" id="valeur">
+  <div class="wrap">
+    <h2 class="h2 center">Moins de recherche, plus de candidatures</h2>
+    <p class="sub center">Trouver une bourse fiable prend des heures : pages en anglais, dates dispersées, faux appels. Pasvers fait le tri pour toi.</p>
+    <div class="grid3">
+      <article class="vp"><div class="vp-ic em"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 3l7 3v5c0 5-3.5 8.5-7 10-3.5-1.5-7-5-7-10V6z"/><path d="m8.7 12 2.3 2.3 4.4-4.6"/></svg></div><h3>Vérifié à la source</h3><p>Chaque fiche renvoie au site officiel et porte sa date de vérification. Pas de montant ni de date inventés : si l'info n'est pas publiée, on l'écrit.</p></article>
+      <article class="vp"><div class="vp-ic sun"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 3a9 9 0 0 1 9 9h-9z" fill="currentColor"/></svg></div><h3>Éligibilité en un coup d'œil</h3><p>Niveau, filière, langues : Pasvers compare ton profil aux critères et te dit « Tu es éligible », « Presque, il te manque… » ou « Pas encore ».</p></article>
+      <article class="vp"><div class="vp-ic ch"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3" y="5" width="18" height="16" rx="2.5"/><path d="M3 10h18M8 3v4M16 3v4M12 13v5M9.5 15.5h5"/></svg></div><h3>Jamais en retard</h3><p>Suis tes dossiers, ajoute les dates limites à ton agenda en un clic et prépare tes documents pièce par pièce.</p></article>
+    </div>
+  </div>
+</section>
+
+<section class="sec alt" id="comment">
+  <div class="wrap">
+    <h2 class="h2 center">Comment ça marche</h2>
+    <ol class="steps">
+      <li><span class="n">1</span><h3>Crée ton profil en 30 secondes</h3><p>Niveau, filière, langues. Aucun compte, aucune donnée envoyée.</p></li>
+      <li><span class="n">2</span><h3>Découvre ce qui te correspond</h3><p>Filtre par type, niveau et date limite, puis cherche par mot-clé : IA, Erasmus, Zindi…</p></li>
+      <li><span class="n">3</span><h3>Avance pas à pas</h3><p>Suis tes candidatures, coche tes documents et ajoute les dates à ton calendrier.</p></li>
+    </ol>
+  </div>
+</section>
+
+<section class="sec" id="opportunites">
+  <div class="wrap">
+    <div class="split-h"><div><h2 class="h2">Les prochaines dates limites</h2><p class="sub">Calculées en direct depuis la base de Pasvers. Vérifie toujours sur le site officiel.</p></div><a class="btn btn-ghost" href="app/#/accueil">Voir toutes les opportunités</a></div>
+    <div class="deadlines" id="deadlines"><p class="muted">Chargement…</p></div>
+    <ul class="types" id="types" aria-label="Opportunités par type"></ul>
+  </div>
+</section>
+
+<section class="sec alt" id="fonctionnalites">
+  <div class="wrap feat">
+    <div class="feat-art" aria-hidden="true"><div class="phone p3"><img src="img/screen-candidatures.png" alt="" width="390" height="844"></div></div>
+    <div>
+      <h2 class="h2">Tout ce qu'il faut pour candidater sereinement</h2>
+      <ul class="feats">
+        <li><span class="fi em"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m5 12.5 4.5 4.5L19 7"/></svg></span><div><h3>Éligibilité</h3><p>Le détail critère par critère, ce qu'il te manque et les conditions officielles résumées.</p></div></li>
+        <li><span class="fi sun"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="2.5"/><path d="M9 4v16M15 4v16"/></svg></span><div><h3>Suivi des candidatures</h3><p>Un tableau À préparer → En cours → Envoyée → Résultat, une checklist de documents et un calendrier.</p></div></li>
+        <li><span class="fi ch"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 20h4L19 9l-4-4L4 16z"/></svg></span><div><h3>Parcours « Apprendre »</h3><p>Lettre de motivation, CV, entretien, lecture d'un appel : des leçons courtes et un quiz.</p></div></li>
+        <li><span class="fi em"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M6 9a6 6 0 0 1 12 0c0 6 2.5 7.5 2.5 7.5h-17S6 15 6 9z"/><path d="M10 20a2 2 0 0 0 4 0"/></svg></span><div><h3>Alertes</h3><p>Ajout au calendrier avec rappels J-7 et J-1. Rappels WhatsApp en opt-in : bientôt.</p></div></li>
+      </ul>
+      <a class="btn mt" href="app/">Essayer maintenant</a>
+    </div>
+  </div>
+</section>
+
+<section class="sec" id="faq">
+  <div class="wrap narrow">
+    <h2 class="h2 center">Questions fréquentes</h2>
+    <details><summary>Pasvers est-il gratuit ?</summary><p>Oui. L'application est gratuite et ne demande aucun compte. Pasvers ne vend aucune « garantie » de bourse : méfie-toi de quiconque le fait.</p></details>
+    <details><summary>D'où viennent les informations ?</summary><p>Des pages officielles des programmes (universités, fondations, organisations). Chaque fiche indique sa source et sa date de vérification. Si une date n'est pas encore publiée, la fiche est marquée « Date à confirmer ».</p></details>
+    <details><summary>Le calcul d'éligibilité est-il fiable ?</summary><p>C'est une aide : il compare ton niveau, ta filière et tes langues aux critères principaux. Les conditions officielles (notes, âge, diplôme, pays) font toujours foi.</p></details>
+    <details><summary>Mes données sont-elles envoyées quelque part ?</summary><p>Non. Ton profil, tes suivis et tes progrès restent dans le stockage local de ton navigateur. Tu peux tout effacer depuis l'onglet Profil.</p></details>
+    <details><summary>Comment installer l'application ?</summary><p>Ouvre l'appli sur ton téléphone, puis utilise « Installer » ou le menu du navigateur → « Ajouter à l'écran d'accueil ». Elle s'ouvre ensuite comme une application, même avec une connexion faible.</p></details>
+    <details><summary>J'ai trouvé une erreur sur une fiche.</summary><p>Merci ! Utilise « Signaler une erreur » sur la fiche concernée : elle repasse alors en vérification.</p></details>
+  </div>
+</section>
+
+<section class="cta-band">
+  <div class="wrap cta-in">
+    <div><h2>Prêt·e pour ton prochain pas ?</h2><p>Ouvre l'appli, crée ton profil et découvre les opportunités qui te correspondent.</p></div>
+    <a class="btn btn-lg btn-sun" href="app/">Ouvrir l'appli</a>
+  </div>
+</section>
+</main>
+
+<footer class="ftr">
+  <div class="wrap ftr-in">
+    <div class="ftr-brand"><img src="img/pasvers-horizontal-mono-white.svg" alt="Pasvers" width="140" height="30"><p>Ton prochain pas commence ici.</p><p class="credit">Projet de Bienvenu ESSEGNON</p></div>
+    <nav aria-label="Liens du pied de page"><h3>Produit</h3><a href="app/">Ouvrir l'appli</a><a href="#fonctionnalites">Fonctionnalités</a><a href="#faq">FAQ</a><a href="https://github.com/bienvenuessegnon/pasvers-proto">Code source</a></nav>
+    <div><h3>Informations</h3><p>Mentions légales : [à compléter]</p><p>Confidentialité : données stockées uniquement sur ton appareil</p><p>Contact : [adresse e-mail à venir]</p></div>
+  </div>
+  <div class="wrap ftr-b"><span>© 2026 Pasvers</span><span>Informations vérifiées le <span data-stat="verif">15 déc. 2026</span>. Vérifie toujours sur le site officiel.</span></div>
+</footer>
+<script src="landing.js" defer></script>
 </body>
 </html>

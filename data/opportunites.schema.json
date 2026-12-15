@@ -1,0 +1,182 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Pasvers : base des opportunités",
+  "type": "object",
+  "required": [
+    "meta",
+    "opportunites"
+  ],
+  "properties": {
+    "meta": {
+      "type": "object",
+      "required": [
+        "verifie_le",
+        "nb"
+      ]
+    },
+    "opportunites": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": [
+          "id",
+          "titre",
+          "organisation",
+          "type",
+          "niveaux",
+          "date_limite",
+          "url_officielle",
+          "sources",
+          "statut",
+          "verifie_le"
+        ],
+        "properties": {
+          "id": {
+            "type": "string",
+            "pattern": "^[a-z0-9-]+$"
+          },
+          "titre": {
+            "type": "string"
+          },
+          "organisation": {
+            "type": "string"
+          },
+          "type": {
+            "enum": [
+              "Bourse",
+              "Stage",
+              "Hackathon",
+              "École d'été",
+              "Programme"
+            ]
+          },
+          "niveaux": {
+            "type": "array",
+            "items": {
+              "enum": [
+                "L1",
+                "L2",
+                "L3",
+                "M1",
+                "M2",
+                "Diplômé·e"
+              ]
+            }
+          },
+          "filieres": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "description": "Vide = non évalué (toutes filières ou non précisé)"
+          },
+          "langues": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "lieu": {
+            "type": "string"
+          },
+          "format": {
+            "type": "string"
+          },
+          "themes": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "ouverture": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "date_limite": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "format": "date",
+            "description": "null = date à confirmer (jamais de date inventée)"
+          },
+          "heure_limite": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "financement": {
+            "type": [
+              "string",
+              "null"
+            ],
+            "description": "Uniquement si publié sur la page officielle"
+          },
+          "eligibilite": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "documents": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "a_verifier": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            }
+          },
+          "url_officielle": {
+            "type": "string",
+            "format": "uri"
+          },
+          "url_candidature": {
+            "type": [
+              "string",
+              "null"
+            ]
+          },
+          "sources": {
+            "type": "array",
+            "items": {
+              "type": "string"
+            },
+            "minItems": 1
+          },
+          "statut": {
+            "enum": [
+              "ouvert",
+              "bientot",
+              "date_a_confirmer",
+              "cloture"
+            ]
+          },
+          "verifie_le": {
+            "type": "string",
+            "format": "date"
+          },
+          "pays_eligibles": {
+            "type": [
+              "array",
+              "string",
+              "null"
+            ]
+          },
+          "controle_liens": {
+            "type": "object"
+          }
+        }
+      }
+    },
+    "ecartees": {
+      "type": "array"
+    }
+  }
+}

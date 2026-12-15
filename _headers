@@ -1,0 +1,14 @@
+/app/manifest.webmanifest
+  Content-Type: application/manifest+json
+/manifest.webmanifest
+  Content-Type: application/manifest+json
+/app/sw.js
+  Cache-Control: no-cache
+/sw.js
+  Cache-Control: no-cache
+/data/*
+  Cache-Control: no-cache
+  Access-Control-Allow-Origin: *
+/*
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin

@@ -1,0 +1,1817 @@
+{
+ "meta": {
+  "genere_le": "2026-12-15",
+  "verifie_le": "2026-12-15",
+  "fuseau": "Africa/Porto-Novo",
+  "nb": 32,
+  "avertissement": "Informations relevées sur les pages officielles le 15 déc. 2026. Vérifie toujours sur le site officiel avant de candidater. Aucun montant ni aucune date n'est inventé : champ vide = non publié.",
+  "statuts": {
+   "ouvert": "Candidatures ouvertes",
+   "bientot": "Ouverture annoncée",
+   "date_a_confirmer": "Date à confirmer",
+   "cloture": "Clôturée"
+  }
+ },
+ "opportunites": [
+  {
+   "id": "kaust-ms-fall-2027",
+   "titre": "KAUST : Master avec KAUST Fellowship (automne 2027)",
+   "organisation": "King Abdullah University of Science and Technology",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Mathématiques",
+    "Data / IA",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Thuwal, Arabie saoudite",
+   "format": "Présentiel",
+   "themes": [
+    "Master",
+    "Sciences"
+   ],
+   "ouverture": "2026-09-28",
+   "date_limite": "2027-01-03",
+   "heure_limite": null,
+   "financement": "Scolarité : Couverte (jusqu'à 35 000 USD/an) · Allocation : 20 000 USD/an (MS) · Logement : Logement de base inclus (partagé) · Voyage : Aide à la relocalisation (visa, déménagement, voyage) · Assurance : Assurance santé incluse · Candidature : Gratuit (selon KAUST : no cost to submit)",
+   "eligibilite": [
+    "Nationalités : toutes (aucune restriction indiquée).",
+    "Niveau : Licence pertinente ; dernière année acceptée avec relevé partiel.",
+    "Académique : GPA min. 3.0/4 (90 % des admis > 3.3).",
+    "Langue : IELTS 7.0 (6.5 par section) ou TOEFL iBT nouvelle échelle 5 (4.5) ; Duolingo et MOI refusés ; candidature possible sans score, exigé avant inscription."
+   ],
+   "documents": [
+    "Relevés officiels (partiels acceptés) + traduction anglaise certifiée",
+    "CV",
+    "Statement of purpose (~750 mots)",
+    "3 référents (e-mail académique)",
+    "Test d'anglais (si disponible)",
+    "Passeport"
+   ],
+   "a_verifier": [
+    "Dates déclarées « tentatives » par KAUST.",
+    "Heure limite non indiquée."
+   ],
+   "url_officielle": "https://admissions.kaust.edu.sa/fees-funding",
+   "url_candidature": "https://apply.kaust.edu.sa/apply/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://admissions.kaust.edu.sa/fees-funding",
+    "https://apply.kaust.edu.sa/apply/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-codas-2027",
+   "titre": "Erasmus Mundus CoDaS : télécoms et data science (2027)",
+   "organisation": "Consortium Unite! (Aalto University, Finlande, coordinateur ; Técnico Lisboa, TU Braunschweig, UPC Barcelona, Grenoble INP-UGA) – Erasmus Mundus Joint Master",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Finlande, Portugal, Allemagne, Espagne, France",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Data"
+   ],
+   "ouverture": "2026-12-01",
+   "date_limite": "2027-01-05",
+   "heure_limite": "15:00 GMT+2 (= 14:00 heure du Bénin) ; pièces (vidéo, lettres, test d'anglais) jusqu'au 12/01/2027 15:00 GMT+2",
+   "financement": "Scolarité : Frais de programme (8 000 €/an) couverts par la bourse EMJM · Allocation : 1 400 € / mois, max. 24 mois (boursiers EMJM) · Logement : À payer sur l'allocation · Voyage : Non couvert (voyage depuis le pays d'origine à la charge de l'étudiant) · Assurance : Assurance santé/accident incluse dans les frais de programme",
+   "eligibilite": [
+    "Nationalité : aucune restriction (« Applicants of all nationalities and countries of residence are welcome »).",
+    "Niveau : Bachelor (180 ECTS / 3 ans) ; candidature possible avec un diplôme non encore obtenu si obtention au plus tard le 31/07/2027.",
+    "Anglais : preuve obligatoire (tests et dispenses acceptés sur la page officielle des exigences linguistiques).",
+    "Ne pas avoir déjà bénéficié d'une bourse Erasmus Mundus ; max. 10 % des bourses pour une même nationalité."
+   ],
+   "documents": [
+    "Formulaire en ligne (pas de brouillon, modifiable pendant la période)",
+    "Relevés de notes officiels (+ traduction autorisée en anglais)",
+    "Copie du passeport ou pièce d'identité officielle avec nationalité",
+    "Preuve du niveau d'anglais",
+    "Vidéo de motivation (lien, ≤ 1 min, ≤ 100 Mo)",
+    "Lettre de motivation (≤ 500 mots, saisie dans le formulaire)",
+    "CV",
+    "Descriptifs des cours pertinents + liste des cours restants",
+    "Lettre de recommandation (facultative, recommandée)"
+   ],
+   "a_verifier": [
+    "Frais de candidature : non confirmé.",
+    "Nombre de bourses EMJM pour 2027 : non confirmé.",
+    "Dispense d'anglais pour un diplômé francophone : non confirmé (a priori non)."
+   ],
+   "url_officielle": "https://www.unite-codas-master.eu/admission.html",
+   "url_candidature": "https://www.unite-codas-master.eu/admission.html",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.unite-codas-master.eu/admission.html"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "eiffel-2027",
+   "titre": "Bourse France Excellence Eiffel : volet Master (session 2027)",
+   "organisation": "Ministère de l'Europe et des Affaires étrangères / Campus France",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "France",
+   "format": "Présentiel",
+   "themes": [
+    "France",
+    "Master"
+   ],
+   "ouverture": "2026-10-02",
+   "date_limite": "2027-01-06",
+   "heure_limite": "Date limite pour les établissements ; la date interne pour l'étudiant est plus tôt (souvent novembre–décembre)",
+   "financement": "Logement : Via allocation",
+   "eligibilite": [
+    "Nationalité étrangère (Bénin non exclu) ; âge ≤ 29 ans pour le Master.",
+    "Seuls les établissements français déposent les dossiers.",
+    "Être candidat à un Master de l'établissement ; ne pas avoir séjourné en France l'année précédente (selon Paris-Saclay).",
+    "Langue : selon le Master."
+   ],
+   "documents": [
+    "Dossier de candidature au Master",
+    "Engagement du candidat (signé)",
+    "Autres pièces selon l'établissement"
+   ],
+   "a_verifier": [
+    "Montants 2027 et couverture des frais de scolarité non vérifiés (voir « Réglementation 2027 » sur Campus France).",
+    "Plusieurs établissements (ex. Paris-Saclay) ont une date interne en novembre, peut-être déjà passée.",
+    "Bourse non « complète » au sens strict si frais non couverts → à confirmer."
+   ],
+   "url_officielle": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+   "url_candidature": "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.campusfrance.org/fr/le-programme-de-bourses-france-excellence-eiffel"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-geotech-2027",
+   "titre": "Erasmus Mundus GeoTech : Master en technologies géospatiales (2027)",
+   "organisation": "Consortium GeoTech (Münster, Castellón, Lisbonne)",
+   "type": "Bourse",
+   "niveaux": [
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Allemagne, Espagne, Portugal",
+   "format": "Présentiel, mobilité (18 mois)",
+   "themes": [
+    "Erasmus Mundus",
+    "Géospatial",
+    "Data"
+   ],
+   "ouverture": null,
+   "date_limite": "2027-01-07",
+   "heure_limite": "18:00 CET",
+   "financement": "Environ 17 bourses Erasmus Mundus : 1 400 €/mois pendant 18 mois (25 200 € au total), frais de scolarité couverts, assurance incluse.",
+   "eligibilite": [
+    "Candidats de pays tiers non associés à Erasmus+ (dont le Bénin) : Licence obtenue au plus tard le 7 janvier 2027.",
+    "Ne pas avoir déjà reçu une bourse Erasmus Mundus Joint Master.",
+    "Mobilité obligatoire dans au moins deux pays du consortium."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Exigences linguistiques et filières acceptées : voir « Formal Requirements » sur le site."
+   ],
+   "url_officielle": "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+   "url_candidature": "https://mastergeotech.info/how-to-apply/dates-and-deadlines/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://mastergeotech.info/fees-fundings/erasmus-mundus-scholarships/",
+    "https://mastergeotech.info/how-to-apply/dates-and-deadlines/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-deai-2027",
+   "titre": "Erasmus Mundus DEAI : Data Engineering & IA (2027-2029)",
+   "organisation": "Consortium ULB (Belgique), UPC (Espagne), TU Wien (Autriche), Lyon 1 (France), Padoue (Italie)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Belgique, Espagne, Autriche, France, Italie",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Data",
+    "IA"
+   ],
+   "ouverture": "2026-10-20",
+   "date_limite": "2027-01-11",
+   "heure_limite": "11:00 UTC (= 12:00 heure du Bénin) ; lettres de référence avant le 18/01/2027",
+   "financement": "Scolarité : Couverte par la bourse EMJM · Logement : Via allocation · Voyage : Via allocation",
+   "eligibilite": [
+    "Nationalités : tous pays (max 10 % des sélectionnés d'une même nationalité).",
+    "Niveau : Licence 180 ECTS, de préférence majeure informatique ; dernière année acceptée.",
+    "Université listée dans WHED (UAC à vérifier : non confirmé).",
+    "Langue : anglais B2 par test reconnu (IELTS 5.5, TOEFL iBT 72…)."
+   ],
+   "documents": [
+    "Formulaire en ligne",
+    "Diplômes avec ECTS et notes",
+    "Expérience professionnelle",
+    "Preuve d'anglais",
+    "1 à 3 référents (lettres via lien privé)",
+    "Lettre de motivation (cover letter)"
+   ],
+   "a_verifier": [
+    "Montant exact de la bourse non affiché sur la page DEAI (standard EMJM 1 400 €/mois).",
+    "Le site a signalé une maintenance du formulaire ; il répondait le 28/11.",
+    "Site deai.ulb.be injoignable depuis notre vérificateur les 12 et 13/12 (page d'admission toujours indexée par les moteurs de recherche) ; dates non revérifiées directement ces deux jours."
+   ],
+   "url_officielle": "https://deai.ulb.be/home/students/admission/",
+   "url_candidature": "https://deai.ulb.ac.be/emundus/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://deai.ulb.ac.be/emundus/",
+    "https://deai.ulb.be/home/students/admission/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-ediss-2027",
+   "titre": "Erasmus Mundus EDISS : logiciels intelligents et données (2027-2029)",
+   "organisation": "Consortium EDISS (Åbo Akademi University, Finlande, coordinateur) – Erasmus Mundus Joint Master",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Finlande et pays du consortium",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Data",
+    "IA"
+   ],
+   "ouverture": "2026-11-16",
+   "date_limite": "2027-01-12",
+   "heure_limite": "15:00 heure d'Helsinki (= 14:00 heure du Bénin) ; pièces jointes modifiables jusqu'au 19/01/2027 23:59 (Helsinki)",
+   "financement": "Scolarité : Frais de participation (9 000 €/an) couverts par la bourse EMJM · Allocation : 1 400 € / mois pendant 24 mois (total bourse 51 600 €) · Logement : À payer sur l'allocation · Voyage : Non couvert séparément (à payer sur l'allocation) · Assurance : Assurance santé/accident incluse",
+   "eligibilite": [
+    "Nationalité : toutes (« All applicants are welcome to apply regardless of nationality »).",
+    "Niveau : Bachelor en informatique ou domaine proche ; si non obtenu à la date limite, attestation officielle de l'université avec la date prévue d'obtention et les UE restantes + relevés de toutes les études (admission conditionnelle jusqu'au dernier vendredi de juillet 2027).",
+    "Langue : exigences d'anglais du programme (test à passer avant la candidature si requis ; détail non confirmé pour un diplômé francophone).",
+    "Ne pas avoir déjà bénéficié d'une bourse Erasmus Mundus."
+   ],
+   "documents": [
+    "Formulaire en ligne sur Studyinfo.fi (à remplir en une seule fois, pas de brouillon)",
+    "Pièces scannées en couleur au format PDF (liste sur le site EDISS)",
+    "Relevés de notes de toutes les études + attestation officielle de date prévue d'obtention de la Licence",
+    "Preuve du niveau d'anglais",
+    "Réponse vidéo demandée par le programme",
+    "Documents certifiés selon les exigences propres au pays (recommandé dès la candidature)"
+   ],
+   "a_verifier": [
+    "Frais de candidature : non confirmé.",
+    "Nombre de bourses EMJM disponibles pour l'intake 7 : « several » (nombre exact non confirmé).",
+    "Test d'anglais exigé ou dispense pour un diplômé d'université francophone : non confirmé."
+   ],
+   "url_officielle": "https://www.master-ediss.eu/admission/",
+   "url_candidature": "https://www.studyinfo.fi",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.master-ediss.eu/admission/",
+    "https://www.studyinfo.fi"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "zindi-itu-telcoretrieve-2027",
+   "titre": "Zindi × UIT : TelcoRetrieve Challenge",
+   "organisation": "Union internationale des télécommunications (UIT/ITU) via Zindi",
+   "type": "Hackathon",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "En ligne",
+   "format": "Compétition en ligne (équipes ≤ 3)",
+   "themes": [
+    "Zindi",
+    "IA générative"
+   ],
+   "ouverture": "2026-11-13",
+   "date_limite": "2027-01-13",
+   "heure_limite": "22:55 UTC (= 23:55 heure du Bénin)",
+   "financement": "Allocation : Prix : 25 000 € (répartition : voir page Zindi) · Candidature : Gratuit",
+   "eligibilite": [
+    "Ouvert à tous (règlement officiel sur Zindi).",
+    "Équipes jusqu'à 3 personnes.",
+    "Compte Zindi requis."
+   ],
+   "documents": [
+    "Aucun document : inscription et soumissions sur Zindi"
+   ],
+   "a_verifier": [
+    "Répartition exacte des prix et calendrier de la phase 2 : voir la page Zindi (non relevés)."
+   ],
+   "url_officielle": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "url_candidature": "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://zindi.africa/competitions/telcoretrieve-challenge-unlocking-telco-knowledge"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "ucl-gatsby-interns-2027",
+   "titre": "UCL Gatsby Unit : stages de recherche rémunérés en ML (2027)",
+   "organisation": "Gatsby Computational Neuroscience Unit, University College London",
+   "type": "Stage",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Mathématiques",
+    "Data / IA",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Londres, Royaume-Uni",
+   "format": "Présentiel (jusqu’à 3 mois)",
+   "themes": [
+    "Recherche",
+    "ML"
+   ],
+   "ouverture": "2026-12-14",
+   "date_limite": "2027-01-14",
+   "heure_limite": "17:00 GMT (= 18:00 heure du Bénin)",
+   "financement": "Allocation : Salaire brut 2 540 £ / mois (à confirmer par UCL), au prorata · Logement : Non couvert (à payer sur le salaire) · Voyage : Aller-retour vers Londres remboursé (train 2e classe ou avion économique)",
+   "eligibilite": [
+    "Nationalités : toutes (« We welcome applications from all suitably qualified candidates »).",
+    "Niveau : étudiant de Licence à qui il reste au plus 1 an, ou diplômé de Licence/Master ; pas de doctorat commencé.",
+    "Domaine : informatique, mathématiques, statistiques, physique, ingénierie… avec forte base mathématique et intérêt pour le ML ou les neurosciences théoriques.",
+    "Bon niveau d'anglais ; disponibilité à temps plein et en présentiel à Londres."
+   ],
+   "documents": [
+    "Inscription sur le portail Gatsby Recruit (apply.gatsby.ucl.ac.uk)",
+    "Pièces exactes : non confirmé (publiées à l'ouverture)"
+   ],
+   "a_verifier": [
+    "Liste des pièces demandées : non confirmé.",
+    "Salaire indiqué « TBC » par UCL.",
+    "Remboursement du visa : formulation exacte à relire sur la page officielle.",
+    "Ouverture effective du 14/12 non revérifiée directement : la page UCL n'a pas répondu à notre vérificateur ce jour (date d'ouverture lue sur la page officielle indexée le 10/12)."
+   ],
+   "url_officielle": "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies",
+   "url_candidature": "https://apply.gatsby.ucl.ac.uk/register",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://apply.gatsby.ucl.ac.uk/register",
+    "https://www.ucl.ac.uk/life-sciences/gatsby/study-and-work/vacancies"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "cmu-africa-mcf-2027",
+   "titre": "CMU-Africa : MS Engineering AI (bourse Mastercard Foundation possible)",
+   "organisation": "Carnegie Mellon University Africa (Kigali) / Mastercard Foundation Scholars Program",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Kigali, Rwanda",
+   "format": "Présentiel",
+   "themes": [
+    "IA",
+    "Mastercard Foundation"
+   ],
+   "ouverture": "2026-10-01",
+   "date_limite": "2027-01-15",
+   "heure_limite": null,
+   "financement": "Scolarité : Couverte pour les boursiers Mastercard · Logement : Frais de vie de base couverts (boursiers) · Voyage : Voyage couvert (boursiers) · Assurance : Assurance santé (boursiers)",
+   "eligibilite": [
+    "Nationalités : non confirmé (bourse Mastercard : jeunes Africains face à des barrières socio-économiques).",
+    "Niveau : Licence (détails non confirmé).",
+    "Bourse : être d'abord admis, puis remplir l'évaluation d'aide financière.",
+    "Langue : Duolingo English Test/IELTS/TOEFL ; DET payé par CMU-Africa si candidature avant le 15/12."
+   ],
+   "documents": [
+    "Candidature en ligne",
+    "Tests de compétences (étape 2)",
+    "Test d'anglais (DET/IELTS/TOEFL)",
+    "Formulaire d'évaluation financière (après admission)",
+    "Autres pièces non confirmé"
+   ],
+   "a_verifier": [
+    "La bourse Mastercard n'est pas garantie : attribuée après admission selon besoin.",
+    "Frais de candidature et liste exacte des pièces non confirmés."
+   ],
+   "url_officielle": "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html",
+   "url_candidature": "https://africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://africa.engineering.cmu.edu/admissions/how-to-apply/index.html",
+    "https://www.africa.engineering.cmu.edu/impact/mastercard-foundation-scholars.html"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "trend-camina-2027",
+   "titre": "TReND-CaMinA 2027 : école d’été en neurosciences computationnelles et ML",
+   "organisation": "TReND in Africa + ENSP Yaoundé + ACNEI",
+   "type": "École d'été",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Yaoundé, Cameroun",
+   "format": "Présentiel (5-21 juillet 2027)",
+   "themes": [
+    "Afrique",
+    "ML",
+    "Neurosciences"
+   ],
+   "ouverture": "2026-12-15",
+   "date_limite": "2027-01-31",
+   "heure_limite": "23:59 GMT (= 00:59 le 01/02 heure du Bénin)",
+   "financement": "Scolarité : Participation au cours couverte · Allocation : Repas couverts · Logement : Couvert · Voyage : Voyage couvert",
+   "eligibilite": [
+    "Étudiants de Licence (undergraduate) ou Master, et jeunes chercheurs basés en Afrique, intéressés par les neurosciences computationnelles et le machine learning.",
+    "Tous parcours académiques encouragés."
+   ],
+   "documents": [
+    "Formulaire (parcours académique + motivation)",
+    "CV d'une page",
+    "2 lettres de recommandation"
+   ],
+   "a_verifier": [
+    "Lien du formulaire publié à l'ouverture (15/12 23:59 GMT)."
+   ],
+   "url_officielle": "https://trendinafrica.org/trend-camina/",
+   "url_candidature": "https://trendinafrica.org/trend-camina/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://trendinafrica.org/trend-camina/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "28digital-master-2027",
+   "titre": "28DIGITAL Master School (ex-EIT Digital) : Masters du numérique, période 1",
+   "organisation": "28DIGITAL Master School (initiée par l'EIT)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Europe (deux universités)",
+   "format": "Présentiel, double diplôme",
+   "themes": [
+    "Europe",
+    "Data",
+    "IA",
+    "Cybersécurité"
+   ],
+   "ouverture": "2026-10-30",
+   "date_limite": "2027-01-31",
+   "heure_limite": "23:59 CET",
+   "financement": "Bourses disponibles (conditions et montants sur la page « Fees and Scholarships »).",
+   "eligibilite": [
+    "Licence complète et adaptée au domaine (les Licences de 180 ECTS sont étudiées au cas par cas).",
+    "Preuve de niveau d'anglais : tous les programmes sont enseignés en anglais.",
+    "La période 1 vise surtout les non-Européens qui doivent demander un titre de séjour."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Montants et critères des bourses : non lus en détail."
+   ],
+   "url_officielle": "https://masterschool.28digital.eu/admissions",
+   "url_candidature": "https://masterschool.28digital.eu/admissions",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://masterschool.28digital.eu/admissions"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-ipcvai-2027",
+   "titre": "Erasmus Mundus IPCV-AI : vision par ordinateur et IA (2027-2029)",
+   "organisation": "Pázmány Péter (Budapest), Universidad Autónoma de Madrid, Université de Bordeaux",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Data / IA",
+    "Mathématiques",
+    "Ingénierie"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Hongrie, Espagne, France",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "IA",
+    "Vision"
+   ],
+   "ouverture": "2026-11-01",
+   "date_limite": "2027-02-02",
+   "heure_limite": "12:00 heure de Paris (= 12:00 heure du Bénin)",
+   "financement": "Scolarité : Entièrement couverte (frais de participation) · Allocation : 1 400 €/mois pendant 24 mois · Logement : Via allocation · Voyage : Via allocation · Assurance : Incluse dans les frais de participation",
+   "eligibilite": [
+    "Nationalités : non confirmé (programme Erasmus Mundus, ouvert à l'international).",
+    "Niveau : Licence (critères d'admission détaillés sur le site).",
+    "Langue : certificat d'anglais ou attestation officielle de l'université.",
+    "Ne pas avoir déjà eu une bourse EMJM."
+   ],
+   "documents": [
+    "CV Europass",
+    "Diplôme de Licence (anglais + original)",
+    "Relevés (anglais + original)",
+    "Lettre de motivation ≤ 1 000 mots",
+    "Certificat d'anglais ou attestation",
+    "Photo",
+    "Passeport",
+    "2ᵉ tour : vidéo de motivation + 2 lettres de recommandation"
+   ],
+   "a_verifier": [
+    "Le diplôme de Licence est demandé ; acceptation d'une attestation de diplôme en cours non confirmé."
+   ],
+   "url_officielle": "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/",
+   "url_candidature": "https://emundus-ipcv.u-bordeaux.fr/en/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://emundus-ipcv.u-bordeaux.fr/en/",
+    "https://ipcv.eu/about-ipcv-program-2/costs-and-funding-2/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-aiss-2027",
+   "titre": "Erasmus Mundus AISS : IA pour des sociétés durables (rentrée 2027)",
+   "organisation": "Consortium AISS (Tallinn University, Estonie, coordinateur)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Estonie et pays du consortium",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "IA"
+   ],
+   "ouverture": "2026-12-02",
+   "date_limite": "2027-02-02",
+   "heure_limite": null,
+   "financement": "Scolarité : Exonérée pour les boursiers Erasmus Mundus · Allocation : 1 400 € / mois pendant les 2 ans nominaux (boursiers) · Logement : À payer sur l'allocation",
+   "eligibilite": [
+    "Nationalité : candidature ouverte aux candidats internationaux (même procédure pour boursiers et autofinancés).",
+    "Diplôme non encore délivré : certificat de résultats d'abord, diplôme et relevés au plus tard le 1er juillet.",
+    "Anglais : preuve obligatoire (ex. TOEFL iBT avant le 21/01/2026 : 92, aucune section < 20 ; seuils IELTS/autres sur la page officielle).",
+    "Documents en anglais ou avec traduction certifiée."
+   ],
+   "documents": [
+    "Vidéo de motivation (≤ 1 min 30, téléversée sur DreamApply, pas de lien TikTok/Instagram/X)",
+    "Portfolio",
+    "CV",
+    "Plan d'autofinancement séparé (obligatoire)",
+    "Preuve d'anglais",
+    "Diplôme/relevés ou certificat de résultats"
+   ],
+   "a_verifier": [
+    "Frais de candidature : non confirmé.",
+    "Heure exacte de clôture : non confirmé.",
+    "Couverture voyage/assurance : non confirmé."
+   ],
+   "url_officielle": "https://aissprogram.eu/how-to-apply/",
+   "url_candidature": "https://aissprogram.eu/application-procedure/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://aissprogram.eu/application-procedure/",
+    "https://aissprogram.eu/how-to-apply/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "zindi-itu-ai-agents-ran-2027",
+   "titre": "Zindi × UIT : AI Agents for RAN Challenge",
+   "organisation": "Union internationale des télécommunications (UIT/ITU) via Zindi",
+   "type": "Hackathon",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "En ligne",
+   "format": "Compétition en ligne",
+   "themes": [
+    "Zindi",
+    "Agents IA",
+    "Télécoms"
+   ],
+   "ouverture": "2026-11-27",
+   "date_limite": "2027-02-05",
+   "heure_limite": "22:00 UTC (= 23:00 heure du Bénin)",
+   "financement": "Allocation : Prix : 30 000 € (répartition : voir page Zindi) · Candidature : Gratuit",
+   "eligibilite": [
+    "Ouvert à tous (règlement officiel sur Zindi).",
+    "Équipes jusqu'à 4 personnes.",
+    "Compte Zindi requis."
+   ],
+   "documents": [
+    "Aucun document : inscription et soumissions sur Zindi"
+   ],
+   "a_verifier": [
+    "Répartition exacte des prix et calendrier de la phase 2 : voir la page Zindi (non relevés)."
+   ],
+   "url_officielle": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+   "url_candidature": "https://zindi.africa/competitions/ai-agents-for-ran-challenge",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://zindi.africa/competitions/ai-agents-for-ran-challenge"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "zindi-amd-physical-ai-safety-2027",
+   "titre": "Zindi : AMD Global Physical AI Behavioral Safety Challenge",
+   "organisation": "AMD via Zindi",
+   "type": "Hackathon",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "En ligne",
+   "format": "Compétition en ligne",
+   "themes": [
+    "Zindi",
+    "IA"
+   ],
+   "ouverture": "2026-11-09",
+   "date_limite": "2027-02-14",
+   "heure_limite": null,
+   "financement": "Candidature : Gratuit",
+   "eligibilite": [
+    "« Open to all » selon la page Zindi.",
+    "Conditions d'éligibilité aux prix : voir l'onglet « Prizes and Eligibility » (non confirmé)."
+   ],
+   "documents": [
+    "Compte Zindi",
+    "Soumissions (9 probabilités de risque par exemple)",
+    "Code si demandé"
+   ],
+   "a_verifier": [
+    "Éligibilité aux prix par pays non lue (onglet « Prizes and Eligibility »)."
+   ],
+   "url_officielle": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "url_candidature": "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://zindi.world/competitions/amd-global-physical-ai-safety-challenge"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "zindi-green-rising-methane-2027",
+   "titre": "Zindi : Green Rising Methane Innovation Challenge",
+   "organisation": "Zindi (Green Rising)",
+   "type": "Hackathon",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "En ligne",
+   "format": "Compétition en ligne",
+   "themes": [
+    "Zindi",
+    "Climat"
+   ],
+   "ouverture": "2026-12-18",
+   "date_limite": "2027-02-14",
+   "heure_limite": "Lancement le 18/12/2026 à 12:00 UTC ; clôture le 14/02/2027 à 12:00 UTC (= 13:00 heure du Bénin)",
+   "financement": "Candidature : Gratuit",
+   "eligibilite": [
+    "Éligibilité par pays : non confirmé (onglet « Prizes and Eligibility » non publié avant le lancement)."
+   ],
+   "documents": [
+    "Compte Zindi",
+    "Soumissions de prévisions"
+   ],
+   "a_verifier": [
+    "Règles et éligibilité aux prix non encore publiées."
+   ],
+   "url_officielle": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+   "url_candidature": "https://zindi.world/competitions/green-rising-methane-innovation-challenge",
+   "statut": "bientot",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://zindi.world/competitions/green-rising-methane-innovation-challenge"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-intermaths-2027",
+   "titre": "Erasmus Mundus InterMaths : mathématiques appliquées (2027-2029)",
+   "organisation": "Consortium InterMaths (L'Aquila, TU Hamburg, TU Wien, UAB Barcelone, Université Côte d'Azur)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Mathématiques",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Italie, Allemagne, Autriche, Espagne, France",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Maths"
+   ],
+   "ouverture": "2026-11-06",
+   "date_limite": "2027-02-17",
+   "heure_limite": "13:00 CET (= 13:00 heure du Bénin) ; référents avant 03/03/2027 13:00 CET",
+   "financement": "Scolarité : Frais de participation (18 000 €) entièrement exonérés pour les boursiers EMJM · Allocation : 1 400 €/mois (18 bourses) · Logement : Via allocation · Voyage : Via allocation · Assurance : Couverture complète incluse · Candidature : Gratuit",
+   "eligibilite": [
+    "Nationalités : toutes ; ≥ 3 bourses réservées aux régions ciblées dont l'Afrique subsaharienne (Bénin listé).",
+    "Niveau : Licence maths/maths appliquées/physique/ingénierie (180 ECTS) ; relevé provisoire accepté.",
+    "Langue : anglais B2 (MOI accepté pour l'admission ; certificat officiel conseillé pour le visa italien).",
+    "Ne pas avoir déjà eu une bourse EMJM."
+   ],
+   "documents": [
+    "Photo",
+    "CV (Europass conseillé)",
+    "Passeport",
+    "Certificat d'anglais ou MOI",
+    "Relevés (provisoires acceptés)",
+    "Description du bagage mathématique (modèle imposé)",
+    "2 lettres de référence académiques (en ligne)",
+    "Lettre d'intention (1 page max)"
+   ],
+   "a_verifier": [],
+   "url_officielle": "https://www.intermaths.eu/erasmus-mundus/apply",
+   "url_candidature": "https://www.intermaths.eu/erasmus-mundus/apply",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.intermaths.eu/erasmus-mundus/apply"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-mathsdisc-2027",
+   "titre": "Erasmus Mundus MATHS-DISC : modélisation et simulation (2027)",
+   "organisation": "Consortium MATHS-DISC (Université de Vérone, Italie, coordinateur ; Bergische Universität Wuppertal ; autres partenaires) – Erasmus Mundus Joint Master",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Mathématiques",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Italie, Allemagne et pays du consortium",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Maths"
+   ],
+   "ouverture": "2026-12-16",
+   "date_limite": "2027-02-26",
+   "heure_limite": "17:00 CET (= 17:00 heure du Bénin)",
+   "financement": "Scolarité : Exonération des frais pour les boursiers EMJM · Allocation : 1 400 € / mois pendant 24 mois (boursiers EMJM) · Logement : À payer sur l'allocation · Voyage : À payer sur l'allocation · Assurance : Assurance complète pendant 2 ans (boursiers)",
+   "eligibilite": [
+    "Nationalités : toutes (bourses attribuées selon le classement, avec restrictions géographiques et de genre).",
+    "Niveau : Licence de 180 ECTS (3 ans) en mathématiques/maths appliquées ou domaine proche à forte base mathématique ; diplôme à obtenir avant le 31/07/2027 pour les non-UE.",
+    "Académique : moyenne générale (CGPA) obligatoirement > 75 %.",
+    "Anglais : TOEFL iBT 80 / IELTS 6.5 / B2 First 173 / C1 Advanced 160 / TOEIC 800 (dispense seulement si études en anglais attestées)."
+   ],
+   "documents": [
+    "Pièce d'identité / passeport",
+    "Relevés et diplômes officiels avec traduction anglaise certifiée",
+    "CGPA (> 75 %)",
+    "Preuve du niveau d'anglais",
+    "CV Europass",
+    "Lettre de motivation",
+    "Choix du type de bourse"
+   ],
+   "a_verifier": [
+    "Frais de candidature : non confirmé.",
+    "Lien du portail de candidature publié à l'ouverture (non confirmé).",
+    "Seuil CGPA > 75 % : conversion du système béninois à vérifier avec le secrétariat."
+   ],
+   "url_officielle": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "url_candidature": "https://www.mathsdisc.eu/admission/how-to-apply/",
+   "statut": "bientot",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.mathsdisc.eu/admission/how-to-apply/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "zindi-itu-farmedge-tinyml-2027",
+   "titre": "Zindi × UIT : FarmEdge TinyML Challenge",
+   "organisation": "Union internationale des télécommunications (UIT/ITU) via Zindi",
+   "type": "Hackathon",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "En ligne",
+   "format": "Compétition en ligne",
+   "themes": [
+    "Zindi",
+    "TinyML",
+    "Agriculture"
+   ],
+   "ouverture": "2026-12-04",
+   "date_limite": "2027-03-01",
+   "heure_limite": "22:00 UTC (= 23:00 heure du Bénin)",
+   "financement": "Allocation : Prix : 1 000 USD (répartition : voir page Zindi) · Candidature : Gratuit",
+   "eligibilite": [
+    "Ouvert à tous (règlement officiel sur Zindi).",
+    "Équipes jusqu'à 4 personnes.",
+    "Compte Zindi requis."
+   ],
+   "documents": [
+    "Aucun document : inscription et soumissions sur Zindi"
+   ],
+   "a_verifier": [
+    "Format particulier : 3 soumissions maximum sous forme de transcriptions Markdown notées par un juge LLM ; le top 5 passe à une évaluation sur matériel (firmware reproduit par les organisateurs) — détails sur la page Zindi.",
+    "Répartition exacte des prix non relevée."
+   ],
+   "url_officielle": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+   "url_candidature": "https://zindi.africa/competitions/farmedge-tinyml-challenge",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://zindi.africa/competitions/farmedge-tinyml-challenge"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "emjm-cyberus-2027",
+   "titre": "Erasmus Mundus CYBERUS : Master en cybersécurité (2027)",
+   "organisation": "Consortium CYBERUS (Université Bretagne Sud, coordinateur)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Ingénierie",
+    "Data / IA"
+   ],
+   "langues": [],
+   "lieu": "France et pays partenaires",
+   "format": "Présentiel, mobilité",
+   "themes": [
+    "Erasmus Mundus",
+    "Cybersécurité"
+   ],
+   "ouverture": "2026-12-01",
+   "date_limite": "2027-03-31",
+   "heure_limite": null,
+   "financement": "Bourses Erasmus Mundus ouvertes aux étudiants de tous les pays (montants : voir le site officiel).",
+   "eligibilite": [
+    "Bourse Erasmus Mundus ouverte à toutes les nationalités, sauf anciens boursiers Erasmus Mundus.",
+    "Candidature possible si la Licence est obtenue au plus tard le 15 juillet 2027.",
+    "Programme à dominante technique (informatique ; génie électrique accepté selon le profil)."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Montant des bourses et exigences d'anglais : voir le site officiel."
+   ],
+   "url_officielle": "https://master-cyberus.eu/",
+   "url_candidature": "https://master-cyberus.eu/faq",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://master-cyberus.eu/",
+    "https://master-cyberus.eu/faq"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "utwente-uts-2027",
+   "titre": "University of Twente Scholarship (UTS) : Master 2027",
+   "organisation": "University of Twente",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Enschede, Pays-Bas",
+   "format": "Présentiel",
+   "themes": [
+    "Pays-Bas",
+    "Master"
+   ],
+   "ouverture": "2026-10-15",
+   "date_limite": "2027-04-01",
+   "heure_limite": "16:00 CET",
+   "financement": "De 3 000 € à 22 000 € pour un an (bourse partielle), prolongeable en 2e année sous conditions de réussite.",
+   "eligibilite": [
+    "Ressortissants des pays listés (le Bénin y figure), hors UE/EEE.",
+    "Être admis (même provisoirement) dans un Master éligible de l'UT débutant en septembre 2027.",
+    "Ne pas être éligible à un prêt étudiant néerlandais.",
+    "Bourse partielle : le candidat doit pouvoir financer le reste des frais."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Liste exacte des Masters éligibles : voir la page officielle."
+   ],
+   "url_officielle": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "url_candidature": "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/",
+   "statut": "ouvert",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.utwente.nl/en/education/scholarship-finder/university-of-twente-scholarship/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "aims-masters-2027",
+   "titre": "AIMS : Master en sciences mathématiques et AMMI (2027)",
+   "organisation": "African Institute for Mathematical Sciences (Sénégal, Ghana, Cameroun, Rwanda, Afrique du Sud)",
+   "type": "Bourse",
+   "niveaux": [
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Mathématiques",
+    "Physique / Sciences",
+    "Informatique",
+    "Data / IA",
+    "Ingénierie"
+   ],
+   "langues": [],
+   "lieu": "Afrique (plusieurs centres)",
+   "format": "Présentiel",
+   "themes": [
+    "Afrique",
+    "Maths",
+    "IA"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": "Scolarité : Aucun frais · Allocation : Petite allocation · Logement : Couvert (boarding) · Voyage : Couvert",
+   "eligibilite": [
+    "Nationalités : étudiants africains (bourses complètes).",
+    "Niveau : diplôme universitaire de 4 ans en maths/sciences (ou à obtenir avant le début).",
+    "⚠ Licence béninoise de 3 ans : acceptation non confirmé."
+   ],
+   "documents": [
+    "Formulaire en ligne",
+    "Coordonnées de 2 référents",
+    "Relevés de notes"
+   ],
+   "a_verifier": [
+    "Lien de candidature 2027 pas encore publié.",
+    "Site AMMI (aimsammi.org) inaccessible le 28/11.",
+    "Exigence de 4 ans d'études : à clarifier pour une Licence 3 ans.",
+    "Date indicative issue des éditions précédentes ou d'une source secondaire (2027-03-23) : non publiée officiellement pour 2027."
+   ],
+   "url_officielle": "https://aims-senegal.org/faqs/",
+   "url_candidature": "https://aims-senegal.org/faqs/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://aims-senegal.org/faqs/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "tef-2027",
+   "titre": "Tony Elumelu Foundation : programme d’entrepreneuriat 2027",
+   "organisation": "Tony Elumelu Foundation",
+   "type": "Programme",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Afrique (54 pays)",
+   "format": "En ligne + accompagnement",
+   "themes": [
+    "Entrepreneuriat"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": "Allocation : Capital d'amorçage 5 000 USD non remboursable (après étapes) · Candidature : Gratuit",
+   "eligibilite": [
+    "Africains de 18 ans et plus résidant en Afrique.",
+    "Idée d'entreprise ou entreprise de moins de 5 ans.",
+    "N'avoir jamais bénéficié du programme."
+   ],
+   "documents": [
+    "Formulaire TEFConnect",
+    "Plus tard : plan d'affaires, projections, vidéo pitch, pièces d'identité"
+   ],
+   "a_verifier": [
+    "Calendrier 2027 basé sur le cycle annuel officiel (1er janvier – 1er mars).",
+    "Date indicative issue des éditions précédentes ou d'une source secondaire (2027-03-01) : non publiée officiellement pour 2027."
+   ],
+   "url_officielle": "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme",
+   "url_candidature": "https://www.tefconnect.com",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.tefconnect.com",
+    "https://www.tonyelumelufoundation.org/tef-entrepreneurship-programme"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "kaist-fall-2027",
+   "titre": "KAIST : admission internationale Master (automne 2027)",
+   "organisation": "Korea Advanced Institute of Science and Technology",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Daejeon, Corée du Sud",
+   "format": "Présentiel",
+   "themes": [
+    "Master",
+    "Asie"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": "Scolarité : Peut couvrir la totalité (selon programme) · Allocation : Allocation mensuelle possible (montant variable)",
+   "eligibilite": [
+    "Nationalités : non coréennes (non confirmé).",
+    "Niveau : Licence (à obtenir avant l'entrée).",
+    "Langue : anglais (non confirmé)."
+   ],
+   "documents": [
+    "non confirmé (publié avec l'appel)"
+   ],
+   "a_verifier": [
+    "Dates 2027 relevées via l'annonce Study in Korea / LinkedIn KAIST, à reconfirmer sur le site officiel à l'ouverture.",
+    "Date indicative issue des éditions précédentes ou d'une source secondaire (2027-02-05) : non publiée officiellement pour 2027."
+   ],
+   "url_officielle": "https://admission.kaist.ac.kr/intl-graduate/",
+   "url_candidature": "https://admission.kaist.ac.kr/intl-graduate/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://admission.kaist.ac.kr/intl-graduate/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "turkiye-burslari-2027",
+   "titre": "Türkiye Bursları 2027 : bourse du gouvernement turc",
+   "organisation": "Gouvernement de Türkiye (YTB)",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Turquie",
+   "format": "Présentiel",
+   "themes": [
+    "Gouvernement"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": null,
+   "eligibilite": [
+    "non confirmé pour 2027 (appel non publié) ; historiquement ouvert à toutes les nationalités."
+   ],
+   "documents": [
+    "non confirmé"
+   ],
+   "a_verifier": [
+    "Seul le calendrier général est publié ; détails 2027 non confirmés.",
+    "Date indicative issue des éditions précédentes ou d'une source secondaire (2027-02-20) : non publiée officiellement pour 2027."
+   ],
+   "url_officielle": "https://www.turkiyeburslari.gov.tr/calendar",
+   "url_candidature": "https://www.turkiyeburslari.gov.tr/calendar",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.turkiyeburslari.gov.tr/calendar"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "paris-saclay-idex-2027",
+   "titre": "Université Paris-Saclay : bourses IDEX de Master international",
+   "organisation": "Université Paris-Saclay",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Île-de-France, France",
+   "format": "Présentiel",
+   "themes": [
+    "France",
+    "Master"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": null,
+   "eligibilite": [
+    "Non-Français, ne résidant pas/étudiant pas en France au moment de la candidature.",
+    "Être admis dans un Master de l'Université Paris-Saclay, puis pré-sélectionné par l'équipe pédagogique."
+   ],
+   "documents": [
+    "Dossier complet de candidature au Master",
+    "E-mail à l'équipe : intérêt IDEX, CV, justification, bio de 3–5 lignes"
+   ],
+   "a_verifier": [
+    "Page officielle IDEX de l'université indisponible (erreur 500) le 28/11.",
+    "Montant non vérifié."
+   ],
+   "url_officielle": "https://ai-master.lisn.upsaclay.fr/admissions/scholarships/",
+   "url_candidature": "https://ai-master.lisn.upsaclay.fr/admissions/scholarships/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://ai-master.lisn.upsaclay.fr/admissions/scholarships/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "dli-2027",
+   "titre": "Deep Learning Indaba 2027 (10e édition)",
+   "organisation": "Deep Learning Indaba",
+   "type": "École d'été",
+   "niveaux": [
+    "L1",
+    "L2",
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Afrique du Sud",
+   "format": "Présentiel",
+   "themes": [
+    "Afrique",
+    "IA"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": null,
+   "eligibilite": [
+    "Étudiants, chercheurs et praticiens d'Afrique et d'ailleurs."
+   ],
+   "documents": [
+    "non confirmé"
+   ],
+   "a_verifier": [
+    "Gratuité/financement complet non garantis."
+   ],
+   "url_officielle": "https://deeplearningindaba.com/2027/",
+   "url_candidature": "https://deeplearningindaba.com/2027/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://deeplearningindaba.com/2027/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "wbg-pioneers-2027",
+   "titre": "Banque mondiale : stages « WBG Pioneers » (cycle printemps/été 2027)",
+   "organisation": "Groupe de la Banque mondiale",
+   "type": "Stage",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Selon le poste",
+   "format": "Stage rémunéré",
+   "themes": [
+    "Développement",
+    "Institutions"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": "Stage rémunéré (salaire horaire), selon la page officielle.",
+   "eligibilite": [
+    "Licence : être étudiant en dernière année.",
+    "Master ou doctorat : être étudiant en cours de cursus.",
+    "Au maximum 3 candidatures par personne.",
+    "Le cycle printemps/été ouvre ses candidatures en janvier-février (dates exactes non publiées)."
+   ],
+   "documents": [
+    "CV (2 pages max.)",
+    "Lettre de motivation (1 page max.)",
+    "Relevés de notes ou attestation d'inscription"
+   ],
+   "a_verifier": [
+    "Dates exactes du cycle 2027."
+   ],
+   "url_officielle": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+   "url_candidature": "https://www.worldbank.org/en/about/careers/programs-and-internships/internship",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.worldbank.org/en/about/careers/programs-and-internships/internship"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "m2l-2027",
+   "titre": "M2L 2027 : Mediterranean Machine Learning Summer School",
+   "organisation": "M2L School",
+   "type": "École d'été",
+   "niveaux": [
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Mathématiques",
+    "Data / IA",
+    "Ingénierie"
+   ],
+   "langues": [],
+   "lieu": "Barcelone, Espagne",
+   "format": "Présentiel (30 août - 3 sept. 2027)",
+   "themes": [
+    "ML",
+    "Recherche"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": null,
+   "eligibilite": [
+    "Public visé : principalement des doctorants (voir le site pour les autres profils)."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Dates de candidature 2027 non publiées.",
+    "Frais et bourses non indiqués."
+   ],
+   "url_officielle": "https://www.m2lschool.org/",
+   "url_candidature": "https://www.m2lschool.org/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.m2lschool.org/"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "oxml-2027",
+   "titre": "OxML 2027 : Oxford Machine Learning School",
+   "organisation": "AI for Global Goals",
+   "type": "École d'été",
+   "niveaux": [
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Mathématiques",
+    "Data / IA",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [],
+   "lieu": "Oxford (Royaume-Uni) et en ligne",
+   "format": "Juin et août 2027, hybride",
+   "themes": [
+    "ML",
+    "IA"
+   ],
+   "ouverture": null,
+   "date_limite": null,
+   "heure_limite": null,
+   "financement": "Inscription payante (tarif étudiant de 200 £ à 1 000 £ selon le programme). Bourses couvrant uniquement les frais d'inscription (voyage et logement non couverts).",
+   "eligibilite": [
+    "Étudiants de Master ou doctorat, ingénieurs et professionnels ayant une solide base en maths, statistiques et programmation.",
+    "Le tarif étudiant demande une référence académique en cours de validité."
+   ],
+   "documents": [],
+   "a_verifier": [
+    "Date limite du formulaire de bourse non publiée."
+   ],
+   "url_officielle": "https://www.oxfordml.school/faq",
+   "url_candidature": "https://www.oxfordml.school/",
+   "statut": "date_a_confirmer",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.oxfordml.school/",
+    "https://www.oxfordml.school/faq"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "mbzuai-msc-2027",
+   "titre": "MBZUAI : Master entièrement financé en IA (rentrée 2027)",
+   "organisation": "Mohamed bin Zayed University of Artificial Intelligence",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "M2",
+    "Diplômé·e"
+   ],
+   "filieres": [
+    "Informatique",
+    "Mathématiques",
+    "Data / IA",
+    "Ingénierie",
+    "Physique / Sciences"
+   ],
+   "langues": [
+    "Anglais"
+   ],
+   "lieu": "Abou Dabi, Émirats arabes unis",
+   "format": "Présentiel",
+   "themes": [
+    "IA",
+    "Master"
+   ],
+   "ouverture": "2026-09-07",
+   "date_limite": "2026-12-15",
+   "heure_limite": "17:00 GST (= 14:00 heure du Bénin)",
+   "financement": "Scolarité : Gratuite (sauf Master in Applied AI, payant – exclu) · Allocation : AED 15 500 / mois (étudiants internationaux) · Voyage : 1 billet aller-retour par an vers le pays d'origine · Assurance : Assurance santé incluse · Candidature : AED 200 après l'examen ; exonéré si score ≥ 75 % ou remboursé à l'inscription",
+   "eligibilite": [
+    "Nationalités : toutes.",
+    "Niveau : Licence STEM (maths, informatique…) ; étudiants en dernière année acceptés avec relevé provisoire.",
+    "Académique : CGPA min. 3.0 ou 3.5/4 selon programme ; examen de sélection en ligne (maths + programmation) obligatoire.",
+    "Langue : preuve d'anglais (IELTS/TOEFL – seuils exacts non confirmé)."
+   ],
+   "documents": [
+    "Formulaire en ligne",
+    "Relevés de notes (provisoires acceptés)",
+    "CV",
+    "Lettre de motivation (statement of purpose)",
+    "Lettres de recommandation",
+    "Preuve d'anglais",
+    "Passeport",
+    "Examen de sélection"
+   ],
+   "a_verifier": [
+    "Le site bloque les robots (HTTP 403 en vérification automatique) mais les pages sont lues via moteur de recherche le 28/11.",
+    "Seuils IELTS/TOEFL exacts non confirmés.",
+    "Logement non mentionné dans la liste officielle des avantages.",
+    "Site officiel toujours bloqué aux robots (HTTP 403) le 12/12 ; date du 15/12 17:00 GST concordante dans plusieurs sources (non revérifiée directement sur la page officielle ce jour)."
+   ],
+   "url_officielle": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "url_candidature": "https://mbzuai.ac.ae/admissions/graduate-masters-admissions",
+   "statut": "cloture",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://mbzuai.ac.ae/admissions/graduate-masters-admissions"
+   ],
+   "pays_eligibles": null
+  },
+  {
+   "id": "epfl-excellence-2027",
+   "titre": "EPFL : Master Excellence Fellowship 2027",
+   "organisation": "École polytechnique fédérale de Lausanne",
+   "type": "Bourse",
+   "niveaux": [
+    "L3",
+    "M1",
+    "Diplômé·e"
+   ],
+   "filieres": [],
+   "langues": [],
+   "lieu": "Lausanne, Suisse",
+   "format": "Présentiel",
+   "themes": [
+    "Master",
+    "Excellence"
+   ],
+   "ouverture": null,
+   "date_limite": "2026-12-15",
+   "heure_limite": null,
+   "financement": "Allocation : CHF 10 000 par semestre · Logement : Non (à payer sur la bourse)",
+   "eligibilite": [
+    "Nationalités : toutes (« Anyone applying to a Master's program at EPFL is eligible »).",
+    "Niveau : Licence ; non titulaire d'un Master.",
+    "Académique : excellence (critères détaillés non confirmé).",
+    "Langue : exigences du Master EPFL (non confirmé)."
+   ],
+   "documents": [
+    "Mêmes documents que l'admission Master EPFL (aucun document supplémentaire)",
+    "Cocher la case « Excellence fellowship »",
+    "Lettres de recommandation (déposées 1 semaine après)"
+   ],
+   "a_verifier": [
+    "Montant des frais de dossier et exonération de scolarité non confirmés.",
+    "CHF 10 000/semestre peut ne pas couvrir tout le coût de la vie à Lausanne → classé P2 avec réserve."
+   ],
+   "url_officielle": "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+   "url_candidature": "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/",
+   "statut": "cloture",
+   "verifie_le": "2026-12-15",
+   "sources": [
+    "https://www.epfl.ch/education/master/master-excellence-fellowships/",
+    "https://www.epfl.ch/education/master/master-excellence-fellowships/how-to-apply/"
+   ],
+   "pays_eligibles": null
+  }
+ ],
+ "ecartees": [
+  {
+   "id": "defi-num-pigier-2026",
+   "titre": "DEFI-NUM (Fondation Pigier-Bénin) – parcours « Vos compétences numériques vers l'emploi »",
+   "raison": "Date limite connue seulement par une source secondaire (non confirmée sur le site officiel)."
+  },
+  {
+   "id": "uba-nec-2026",
+   "titre": "Fondation UBA – Concours national de dissertation 2026 (thème IA)",
+   "raison": "Réservé aux élèves de seconde à terminale (non compatible L3)."
+  },
+  {
+   "id": "si-sisgp-2027",
+   "titre": "Swedish Institute Scholarships for Global Professionals 2027/28",
+   "raison": "Bénin absent de la liste des pays éligibles (selon recherche) ; exige aussi de l'expérience professionnelle."
+  },
+  {
+   "id": "stipendium-hungaricum-2027",
+   "titre": "Stipendium Hungaricum 2027/28",
+   "raison": "Bénin non listé parmi les pays partenaires (vérification indirecte, à reconfirmer) ; appel 2027 non publié."
+  },
+  {
+   "id": "vliruos-hasselt-stat-ds-2027",
+   "titre": "VLIR-UOS ICP Connect – Master of Statistics and Data Science (Hasselt)",
+   "raison": "Programme sans bourse pour 2027–2028 (Bénin pourtant éligible à VLIR-UOS)."
+  },
+  {
+   "id": "ares-masters-2027",
+   "titre": "ARES – Bourses de masters de spécialisation 2027–2028",
+   "raison": "Clôturé le 18/09/2026 ; prochain appel annoncé en août 2027 (Bénin éligible)."
+  },
+  {
+   "id": "mcf-edinburgh-uct-toronto-2027",
+   "titre": "Mastercard Foundation Scholars – Edinburgh / UCT / Toronto (2027)",
+   "raison": "Clôturés ou sans cohorte 2027 (UCT 31/10/2026, Edinburgh 19/11/2026, Toronto pas d'intake 2027–28)."
+  },
+  {
+   "id": "emjm-emai-2027",
+   "titre": "Erasmus Mundus EMAI – Artificial Intelligence (2027–2029)",
+   "raison": "Aucune bourse Erasmus Mundus pour la cohorte 2027 ; seulement 2 exonérations de frais pour non-UE (pas d'allocation) → financement partiel."
+  },
+  {
+   "id": "mathmods-realmaths-2027",
+   "titre": "MathMods / RealMaths (réseau InterMaths) 2027",
+   "raison": "Exonération partielle seulement (3 000 € restent à payer) ; même formulaire qu'InterMaths, donc couvert par l'entrée InterMaths."
+  },
+  {
+   "id": "eeml-2027",
+   "titre": "EEML 2027 (Eastern European ML Summer School)",
+   "raison": "Édition 2027 annoncée (12–17/07/2027, Brașov, Roumanie) mais appel à candidatures non publié (page de candidature en 404) ; à revérifier."
+  },
+  {
+   "id": "huawei-ict-2026-27",
+   "titre": "Huawei ICT Competition 2026–2027",
+   "raison": "Participation du Bénin et date limite nationale non établies."
+  },
+  {
+   "id": "alx-2027",
+   "titre": "ALX AI Career Essentials / Data Science 2027",
+   "raison": "Candidatures pas encore ouvertes ; éligibilité du Bénin non confirmée (inscription d'intérêt seulement)."
+  },
+  {
+   "id": "chpc-nithecs-css-2027",
+   "titre": "CHPC/NITheCS Coding Summer School 2027 (Data Science & ML, Afrique du Sud)",
+   "raison": "Réservée aux étudiants/chercheurs sud-africains, présence obligatoire dans des centres régionaux en Afrique du Sud."
+  },
+  {
+   "id": "gates-ai-fellows-2027",
+   "titre": "Gates Foundation AI Fellows Program 2027 (Afrique)",
+   "raison": "Exige au moins 2 ans d'expérience en IA appliquée (non compatible L3) ; page officielle non vérifiée."
+  },
+  {
+   "id": "eth-esop-2027",
+   "titre": "ETH Zurich – Excellence Scholarship & Opportunity Programme (ESOP) 2027",
+   "raison": "Expirée (clôture le 30/11/2026 à 11:59 CET)."
+  },
+  {
+   "id": "fupro-challenge-agri-app-2026",
+   "titre": "FUPRO – Hackathon Challenge Agri App 2026",
+   "raison": "Expirée (clôture le 30/11/2026)."
+  },
+  {
+   "id": "emildai-2027",
+   "titre": "Erasmus Mundus EMILDAI – European Master in Law, Data and AI (2027–2029)",
+   "raison": "Master orienté droit/régulation (peu aligné avec un profil MIA) et bourses 2027 non encore précisées par le programme ; clôture 17/01/2027."
+  },
+  {
+   "id": "atf-ai-challenge-2026",
+   "titre": "ATF AI Challenge 2026",
+   "raison": "Réservé au Ghana, Kenya, Nigeria et Afrique du Sud."
+  },
+  {
+   "id": "geoai-ucph-2027",
+   "titre": "GeoAI for Land Systems Science – bourses MSc Université de Copenhague 2027",
+   "raison": "Clôturé le 15/11/2026 et réservé au Rwanda et à l'Afrique australe."
+  },
+  {
+   "id": "ama-benin-2026",
+   "titre": "Académie des Mathématiques Appliquées (AMA) – cohorte Data & IA 2026-2027 (Bénin)",
+   "raison": "Non gratuite : 460 000 FCFA (PIIA) ou 685 000 FCFA (PSDS) sans bourse ; bourses au mérite seulement après sélection. Clôture 06/12/2026 23:59 (heure du Bénin) — à considérer seulement si tu acceptes le risque de frais."
+  },
+  {
+   "id": "hertie-african-scholars-mds-2027",
+   "titre": "Hertie School – African Scholars Programme (Master Data Science / AI for Public Policy)",
+   "raison": "Expirée (dépôt avant le 01/12/2026 23:59 CET)."
+  },
+  {
+   "id": "deepmind-stellenbosch-2027",
+   "titre": "Google DeepMind Scholarships – MSc ML & AI, Stellenbosch University (janvier 2027)",
+   "raison": "Clôturé : candidature au MSc requise avant le 15/08/2026."
+  },
+  {
+   "id": "african-languages-lab-intern-2027",
+   "titre": "African Languages Lab – stages à distance 2026/2027",
+   "raison": "Source secondaire uniquement ; rémunération et date limite non établies ; priorité Kenya, Rwanda, Ghana."
+  },
+  {
+   "id": "eth-ssrf-2027",
+   "titre": "ETH Zurich – Student Summer Research Fellowship 2027 (informatique)",
+   "raison": "Non compatible : il faut être diplômé au plus tôt l'année suivant le stage (2028+), or la Licence se termine en 2027. Clôture 16/12/2026 13:00 CET."
+  },
+  {
+   "id": "mcf-asu-2027",
+   "titre": "Mastercard Foundation – Arizona State University (MS Data Science 2027–28)",
+   "raison": "Clôturé le 27/09/2026 (selon sources secondaires)."
+  },
+  {
+   "id": "baic-feminin-decembre-tech-2026",
+   "titre": "BAIC au Féminin – « Décembre Tech en cadeau » (ateliers 05, 12 et 19/12)",
+   "raison": "Ateliers réservés aux femmes : non éligible."
+  },
+  {
+   "id": "cactus-tuebingen-2027",
+   "titre": "CaCTüS – Computation and Cognition Tübingen Summer Internship 2027",
+   "raison": "Candidatures 2027 closes (prochain appel : CaCTüS 2028, ouverture automne 2027)."
+  },
+  {
+   "id": "ilabafrica-research-scholar-2027",
+   "titre": "@iLabAfrica (Strathmore University, Kenya) – Research Scholarship + MSc Data Science",
+   "raison": "Éligibilité des non-Kenyans non établie ; lettre d'admission préalable à Strathmore exigée ; allocation de 15 000 KSh/mois sans transport ni logement (pas un financement complet pour un étudiant étranger)."
+  },
+  {
+   "id": "easy-ml-nairobi-2027",
+   "titre": "EASY-ML 2027 – East African School on Advanced Machine Learning (Nairobi)",
+   "raison": "Réservée aux étudiants de Master/doctorat d'Afrique de l'Est ; candidatures closes le 30/10/2026."
+  },
+  {
+   "id": "idia-bigdata2bigideas-2027",
+   "titre": "Big Data to Big Ideas Summer School 2027 (IDIA, Le Cap)",
+   "raison": "Réservée aux pays partenaires africains du SKA (Bénin non concerné)."
+  },
+  {
+   "id": "aims-za-ai-for-science-2027",
+   "titre": "AIMS South Africa – AI for Science Master's (bourses Google DeepMind) 2027-28",
+   "raison": "Exige une licence de 4 ans ou 3 ans + honours (équivalent M1 dans le système LMD) d'ici août 2027 : non compatible avec une L3 seule. Candidatures 2027-28 ouvertes en janvier 2027, clôture le 08/03/2027 (à reconsidérer après un M1)."
+  },
+  {
+   "id": "digitalent-bamako-2026",
+   "titre": "DigiTalent Bamako – formation numérique et IA (LuxDev/UE)",
+   "raison": "Réservé aux résidents du District de Bamako (Mali) ; clos le 05/12/2026."
+  },
+  {
+   "id": "zindi-genai-for-good-cities-2026",
+   "titre": "GenAI for Good Challenge: Cities Edition – Phase 1 (IEEE HT x PNUD, Zindi)",
+   "raison": "Repérée le 13/12 seulement : la phase 1 clôture le 14/12/2026 à 04:59 UTC (moins de 24 h) et exige une équipe d'au moins 2 personnes ; délai irréaliste."
+  },
+  {
+   "id": "zindi-dischem-2026",
+   "titre": "Dis-Chem Product Data Enrichment Challenge (Zindi)",
+   "raison": "Repérée le jour de sa clôture (13/12/2026 23:59 UTC) ; délai irréaliste."
+  },
+  {
+   "id": "zindi-french-embassy-vessel-noise-2026",
+   "titre": "Underwater Vessel Noise Challenge (Ambassade de France en Afrique du Sud, Zindi)",
+   "raison": "Repérée le jour de sa clôture (13/12/2026 23:59 UTC) ; délai irréaliste."
+  },
+  {
+   "id": "zindi-fongbe-asr-2026",
+   "titre": "Zindi – Frugal Tonal ASR Challenge for Fongbe",
+   "raison": "Expirée (clôture le 13/12/2026 à 23:59 UTC)."
+  },
+  {
+   "id": "zindi-hotosm-roads-2026",
+   "titre": "Zindi – HOTOSM African Highway Segmentation",
+   "raison": "Expirée (clôture le 13/12/2026 à 23:59 UTC)."
+  },
+  {
+   "id": "dbau-bourse-chinoise-2027",
+   "titre": "Bourses du Gouvernement chinois 2027-2028 via la DBAU (dont 1 Master en intelligence artificielle)",
+   "raison": "Le communiqué officiel exige d'être titulaire de la licence (copie légalisée) au dépôt, au plus tard le 12/01/2027 à 12:30 à la DBAU, ainsi qu'une lettre de préadmission : non compatible avec une L3 en cours. À reconsidérer pour l'appel 2028-2029 une fois la licence obtenue."
+  },
+  {
+   "id": "oci-chine-2027",
+   "titre": "Bourses du Gouvernement chinois pour les États membres de l'OCI 2027-2028 (DBAU/DGCI)",
+   "raison": "Le Master exige d'être titulaire d'une licence et une pré-admission d'une université chinoise : non compatible avec une L3 en cours."
+  }
+ ]
+}

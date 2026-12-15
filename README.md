@@ -1,31 +1,19 @@
-# Pasvers — prototype PWA
+# Pasvers : Ton prochain pas commence ici
 
-**« Ton prochain pas commence ici »**
+Pasvers aide les étudiants béninois et ouest-africains à trouver des opportunités **vérifiées** (bourses et Masters financés, stages, hackathons, écoles d'été), à voir s'ils sont éligibles et à suivre leurs candidatures.
 
-Pasvers est une PWA sociale qui recense les bourses, stages, hackathons et écoles d'été **vérifiés** pour les étudiants béninois. Ce dépôt contient un **prototype cliquable, mobile-first, en français**, conçu à partir de la charte graphique Pasvers (émeraude, jaune tournesol, ivoire ; Poppins et Inter).
+- Page d'accueil : https://bienvenuessegnon.github.io/pasvers-proto/
+- Application (PWA installable) : https://bienvenuessegnon.github.io/pasvers-proto/app/
+- Démo avec profil neutre : https://bienvenuessegnon.github.io/pasvers-proto/app/?demo=1#/accueil
+- Miroir : https://pasvers-proto.netlify.app
 
-## Essayer le prototype
+## Données
+- `data/opportunites.json` : 32 fiches réelles vérifiées le 15 décembre 2026 sur les sites officiels (schéma : `data/opportunites.schema.json`, journal des sources : `data/SOURCES.md`).
+- Aucune date, aucun montant ni critère n'est inventé. Si un organisme n'a pas encore publié sa date limite, la fiche affiche « Date à confirmer ».
+- `python3 scripts/update_data.py` revérifie les liens officiels et signale les dates passées (`--write` pour enregistrer les statuts).
+- Pasvers n'est affilié à aucun des organismes cités. Vérifie toujours sur le site officiel avant de candidater.
 
-- **En ligne :** https://bienvenuessegnon.github.io/pasvers-proto/
-- **Mode démo** (profil d'exemple pré-rempli) : https://bienvenuessegnon.github.io/pasvers-proto/?demo=1#/accueil
+## Technique
+HTML, CSS et JavaScript sans framework. Le profil, les suivis et la progression restent dans le navigateur (localStorage) : aucun compte, aucune donnée envoyée.
 
-Sur téléphone, ouvrez le lien puis « Ajouter à l'écran d'accueil » pour l'installer comme application.
-
-![Aperçu des écrans](screens/composite-5-ecrans.png)
-
-## Écrans
-
-Onboarding (3 écrans) et profil rapide · Accueil / fil avec filtres · Fiche opportunité (éligibilité, checklist, postuler en groupe, témoignages, signaler une erreur) · Mes candidatures (tableau et calendrier) · Apprendre (parcours et quiz) · Communauté (groupes et mentors) · Profil (XP, badges, notifications push / WhatsApp) · Espace équipe « File à valider ».
-
-Les captures de tous les écrans (390 × 844) sont dans [`screens/`](screens/). La note de cadrage V1 est dans [`NOTE-V1.md`](NOTE-V1.md).
-
-## Données d'exemple
-
-> ⚠️ Toutes les informations affichées sont des **données d'exemple**. Les dates sont relatives (calculées à partir de la date du jour), et les montants et liens officiels sont des espaces réservés à vérifier. Il n'y a pas de backend : l'état est enregistré dans le navigateur (localStorage).
-
-## Lancer en local
-
-```bash
-python3 -m http.server 8765
-# puis ouvrir http://localhost:8765/?demo=1#/accueil
-```
+Projet de Bienvenu ESSEGNON.
